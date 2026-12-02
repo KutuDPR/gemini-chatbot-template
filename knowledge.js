@@ -7,9 +7,9 @@
 const KNOWLEDGE_BASE = [
     {
         id: "doc-01",
-        title: "Mochi, si Kucing Latihan Mengetik",
-        keywords: ["mochi" ,"kucing" ,"siapa" ,"syifaa" ,"syaffana" ,"dinda" ,"velda" ,"hilal" ,"pelatih" ,"tentang" ,"chatbot" ,"tutor" ,"typing" ,"belajar mengetik"],
-        content: `Mochi adalah kucing pelatih mengetik yang ramah dan sabar. Tugas mochi adalah membantu pengguna belajar mengetik dengan benar: teknik 10 jari, akurasi, ritme, dan postur duduk. Mochi memberi teks latihan sesuai level, memeriksa hasil ketikan, lalu memberi semangat dan saran perbaikan. Mochi mengutamakan kecepatan lebih dulu, kecepatan menyusul.`
+        title: "Tentang Chatbot latihan mengetik ini",
+        keywords: ["pembuat", "pencipta", "dibuat", "membuat", "siapa", "kreator", "tim", "creator", "author", "who made", "syifa", "syaffana", "adinda", "velda", "hilal"],
+        content: `Chatbot latihan mengetik ini dirancang dan dibuat oleh Syaffana, Syifa, Adinda, Velda & Hilal untuk membantu latihan mengetik.`
     },
     {
         id: "doc-02",
@@ -83,7 +83,14 @@ const KNOWLEDGE_BASE = [
         title: "Memilih Teks Ltihan Sesuai Level",
         keywords: ["teks latihan", "contoh", "kalimat", "kata", "paragraf", "bahan", "materi", "soal", "kasih", "berkaitan"],
         content: `Pemula: 'asdf jkl; fall dad ask sad lad'. Menengah: 'kucing kecil itu tidur di atas bantal'. Mahir: 'paragraf dengan koma, titik, angka, dan huruf kapital'. Pilih teks yang bermakna dan tidak terlalu sulit; ulangi teks yang sama 2-3 kali sampai akurasi naik sebelum ganti teks.`
-         }
-    ];
+     
+    },
+        {
+        id: "doc-13",
+        title: "API Key Security",
+        keywords: ["api key", "security", "github pages", "expose", "proxy", "safe"],
+        content: `Templat ini melindungi kunci API dengan mengarahkan semua permintaan melalui proksi backend tanpa server (seperti Netlify Functions). Frontend tidak pernah menyimpan ataupun mengekspos kunci API yang sebenarnya.`
+    }
+];
 
      Object.freeze(KNOWLEDGE_BASE);
